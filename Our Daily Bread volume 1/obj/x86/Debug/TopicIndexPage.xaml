@@ -1,0 +1,34 @@
+﻿<Page
+    x:Class="Our_Daily_Bread_volume_1.TopicIndexPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Our_Daily_Bread_volume_1"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+  
+    mc:Ignorable="d"
+    Background="Black">
+
+    <Grid>
+        <Image x:ConnectionId='2' x:Name="image" Height="595" Margin="0,10,0,0" VerticalAlignment="Top" Source="/Assets/desert-main.jpg" Stretch="Fill" HorizontalAlignment="Center" Width="1500" FocusVisualPrimaryBrush="#FF1B1A1A" FocusVisualSecondaryBrush="#99151313"/>
+        <Rectangle HorizontalAlignment="Center" Height="595" Margin="0,10,0,0" Stroke="Black" VerticalAlignment="Top" Width="1500">
+            <Rectangle.Fill>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="Black" Offset="1"/>
+                    <GradientStop Color="#00000000" Offset="0.674"/>
+                </LinearGradientBrush>
+            </Rectangle.Fill>
+        </Rectangle>
+        <TextBlock x:ConnectionId='3' x:Name="odbTitle" HorizontalAlignment="Left" Height="124" Margin="70,355,0,0" Text  ="Our Daily Bread" TextWrapping="Wrap" VerticalAlignment="Top" Width="724" FontSize="90"/>
+        <TextBlock x:ConnectionId='4' x:Name="odbVerse" HorizontalAlignment="Left" Height="76" Margin="70,475,0,0" Text="O God you are my God, earnestly I will seek you, my soul thirsts for you, my body longs for you, in a dry and weary land where there is no water." TextWrapping="Wrap" VerticalAlignment="Top" Width="721" FontSize="22"/>
+        <TextBlock x:ConnectionId='5' x:Name="textBlock" HorizontalAlignment="Left" Height="37" Margin="70,539,0,0" Text="Psalms 63:1 ~ NIV" TextWrapping="Wrap" VerticalAlignment="Top" Width="282" FontSize="20" FontFamily="Segoe Script"/>
+        
+            <GridView>
+                <GridViewItem Height="50">
+                    <Image  Source="Assets/coast.jpg"/>
+                </GridViewItem>
+            </GridView>
+        
+    </Grid>
+</Page>
+

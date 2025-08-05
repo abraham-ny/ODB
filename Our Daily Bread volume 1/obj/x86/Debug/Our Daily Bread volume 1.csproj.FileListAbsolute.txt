@@ -1,0 +1,55 @@
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\Our Daily Bread volume 1.csproj.AssemblyReference.cache
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\App.g.i.cs
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\App.g.cs
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\MainPage.g.i.cs
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\MainPage.g.cs
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\ReadsPage.g.i.cs
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\ReadsPage.g.cs
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\TopicIndexPage.g.i.cs
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\TopicIndexPage.g.cs
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\XamlTypeInfo.g.cs
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\App.xaml
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\MainPage.xaml
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\ReadsPage.xaml
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\TopicIndexPage.xaml
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\App.xbf
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\MainPage.xbf
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\ReadsPage.xbf
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\TopicIndexPage.xbf
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\XamlSaveStateFile.xml
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\bin\x86\Debug\App.xbf
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\bin\x86\Debug\MainPage.xbf
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\bin\x86\Debug\ReadsPage.xbf
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\bin\x86\Debug\TopicIndexPage.xbf
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\bin\x86\Debug\Our Daily Bread volume 1.xr.xml
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\bin\x86\Debug\Our Daily Bread volume 1.exe
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\bin\x86\Debug\Our Daily Bread volume 1.pdb
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\bin\x86\Debug\resources.pri
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\bin\x86\Debug\AppxManifest.xml
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\bin\x86\Debug\Core\AppxManifest.xml
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\bin\x86\Debug\Core\Our Daily Bread volume 1.exe
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\bin\x86\Debug\Our Daily Bread volume 1.build.appxrecipe
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\bin\x86\Debug\System.Runtime.dll
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\bin\x86\Debug\Microsoft.UI.Xaml.Markup.winmd
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\Our Daily Bread volume 1.csproj.CoreCompileInputs.cache
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\Our Daily Bread volume 1.csproj.CopyComplete
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\Our Daily Bread volume 1.exe
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\Our Daily Bread volume 1.pdb
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\ResourceHandlingTask.state
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\priconfig.xml
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\priconfig.xml.intermediate
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\unfiltered.layout.resfiles
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\unfiltered.layout.resfiles.intermediate
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\filtered.layout.resfiles
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\filtered.layout.resfiles.intermediate
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\excluded.layout.resfiles
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\excluded.layout.resfiles.intermediate
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\resources.resfiles
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\resources.resfiles.intermediate
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\pri.resfiles
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\pri.resfiles.intermediate
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\qualifiers.txt
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\qualifiers.txt.intermediate
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\MultipleQualifiersPerDimensionFound.txt
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\ProjectArchitectures.txt
+C:\Users\Abummoja\source\repos\Our Daily Bread\Our Daily Bread volume 1\obj\x86\Debug\.winmd_cache\$Microsoft.UI.Xaml.Markup.winmd_637424707200000000.json
